@@ -295,8 +295,8 @@ Railway menyediakan **ephemeral storage** (file hilang saat restart). Untuk prod
 ## 👨‍💻 Author
 
 **Your Name**  
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@arizal132](https://github.com/arizal132)
+- Email: rizalapri949@gmail.com
 
 ## 🎉 Selesai!
 
